@@ -1,0 +1,31 @@
+{
+  "packageId": "app.signbridge.ai.twa",
+  "host": "ais-pre-73sseuzd6dfd2655eusfgk-121109181796.europe-west2.run.app",
+  "name": "SignBridge AI — مترجم لغة الإشارة المصرية",
+  "launcherName": "SignBridge",
+  "themeColor": "#07090F",
+  "navigationColor": "#07090F",
+  "backgroundColor": "#07090F",
+  "startUrl": "/?source=android_apk",
+  "iconUrl": "https://ais-pre-73sseuzd6dfd2655eusfgk-121109181796.europe-west2.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-73sseuzd6dfd2655eusfgk-121109181796.europe-west2.run.app/pwa-maskable-512x512.png",
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "minSdkVersion": 21,
+  "targetSdkVersion": 34,
+  "display": "standalone",
+  "orientation": "portrait",
+  "webManifestUrl": "https://ais-pre-73sseuzd6dfd2655eusfgk-121109181796.europe-west2.run.app/manifest.webmanifest",
+  "features": {
+    "locationDelegation": {
+      "enabled": false
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "signingKey": {
+    "alias": "android",
+    "storePath": "./android.keystore"
+  }
+}

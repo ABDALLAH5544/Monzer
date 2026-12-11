@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.signbridge.ai.twa",
+      "sha256_cert_fingerprints": [
+        "14:6D:E9:7D:0F:52:AB:E0:41:F9:6B:4A:2A:9C:7E:8E:D9:6A:8C:38:2B:A3:4E:5F:7B:8A:9D:0E:1F:2A:3B:4C"
+      ]
+    }
+  }
+]
